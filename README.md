@@ -1,2 +1,7 @@
-# Check-Positive-or-Negative
-This Python program identifies whether an entered number is positive, negative, or zero using conditional statements.
+n = int(input("Enter a number: "))
+if n > 0:
+    print("Positive Number")
+elif n < 0:
+    print("Negative Number")
+else:
+    print("Zero")
